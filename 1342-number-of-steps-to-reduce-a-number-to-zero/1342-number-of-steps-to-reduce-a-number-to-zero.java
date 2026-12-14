@@ -1,16 +1,21 @@
 class Solution {
-    public int numberOfSteps(int num) {
-        int c = 0;
-        while(num > 0){
-            if(num % 2 == 0){
-                num = num/2;
-                c++;
+
+    public static int even(int temp,int c){
+        if(temp <= 0){
+            return c;
+        }
+        
+            if(temp %2 == 0){
+                return Solution.even(temp/2,++c);
+               
             }
             else{
-                num -= 1;
-                c++;
+                return Solution.even(temp - 1,++c);
+               
             }
-        }
-        return c;
+        
+    }
+    public int numberOfSteps(int num) {
+        return Solution.even(num, 0);
     }
 }
