@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/KaranOdedra01/DSA/tree/master/0013-roman-to-integer) |
+| [0326-power-of-three](https://github.com/KaranOdedra01/DSA/tree/master/0326-power-of-three) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/KaranOdedra01/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/KaranOdedra01/DSA/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/KaranOdedra01/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/KaranOdedra01/DSA/tree/master/0206-reverse-linked-list) |
+| [0326-power-of-three](https://github.com/KaranOdedra01/DSA/tree/master/0326-power-of-three) |
 ## Simulation
 |  |
 | ------- |
