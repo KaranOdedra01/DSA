@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/KaranOdedra01/DSA/tree/master/0013-roman-to-integer) |
+| [0258-add-digits](https://github.com/KaranOdedra01/DSA/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/KaranOdedra01/DSA/tree/master/0326-power-of-three) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/KaranOdedra01/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/KaranOdedra01/DSA/tree/master/1716-calculate-money-in-leetcode-bank) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/KaranOdedra01/DSA/tree/master/0258-add-digits) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/KaranOdedra01/DSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Manacher
 |  |
@@ -259,4 +261,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1095-find-in-mountain-array](https://github.com/KaranOdedra01/DSA/tree/master/1095-find-in-mountain-array) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/KaranOdedra01/DSA/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
