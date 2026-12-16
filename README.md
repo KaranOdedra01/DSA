@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1716-calculate-money-in-leetcode-bank](https://github.com/KaranOdedra01/DSA/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/KaranOdedra01/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1903-largest-odd-number-in-string](https://github.com/KaranOdedra01/DSA/tree/master/1903-largest-odd-number-in-string) |
+| [1922-count-good-numbers](https://github.com/KaranOdedra01/DSA/tree/master/1922-count-good-numbers) |
 | [1927-sum-game](https://github.com/KaranOdedra01/DSA/tree/master/1927-sum-game) |
 | [2864-maximum-odd-binary-number](https://github.com/KaranOdedra01/DSA/tree/master/2864-maximum-odd-binary-number) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/KaranOdedra01/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0206-reverse-linked-list](https://github.com/KaranOdedra01/DSA/tree/master/0206-reverse-linked-list) |
 | [0326-power-of-three](https://github.com/KaranOdedra01/DSA/tree/master/0326-power-of-three) |
+| [1922-count-good-numbers](https://github.com/KaranOdedra01/DSA/tree/master/1922-count-good-numbers) |
 ## Simulation
 |  |
 | ------- |
