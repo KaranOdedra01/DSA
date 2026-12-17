@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/KaranOdedra01/DSA/tree/master/0011-container-with-most-water) |
+| [0397-integer-replacement](https://github.com/KaranOdedra01/DSA/tree/master/0397-integer-replacement) |
 | [1903-largest-odd-number-in-string](https://github.com/KaranOdedra01/DSA/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/KaranOdedra01/DSA/tree/master/1927-sum-game) |
 | [2864-maximum-odd-binary-number](https://github.com/KaranOdedra01/DSA/tree/master/2864-maximum-odd-binary-number) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/KaranOdedra01/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0119-pascals-triangle-ii](https://github.com/KaranOdedra01/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0392-is-subsequence](https://github.com/KaranOdedra01/DSA/tree/master/0392-is-subsequence) |
+| [0397-integer-replacement](https://github.com/KaranOdedra01/DSA/tree/master/0397-integer-replacement) |
 ## Counting
 |  |
 | ------- |
@@ -159,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/KaranOdedra01/DSA/tree/master/0191-number-of-1-bits) |
+| [0397-integer-replacement](https://github.com/KaranOdedra01/DSA/tree/master/0397-integer-replacement) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/KaranOdedra01/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Two Pointers
 |  |
@@ -265,4 +268,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/KaranOdedra01/DSA/tree/master/0258-add-digits) |
+## Memoization
+|  |
+| ------- |
+| [0397-integer-replacement](https://github.com/KaranOdedra01/DSA/tree/master/0397-integer-replacement) |
 <!---LeetCode Topics End-->
