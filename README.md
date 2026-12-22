@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/KaranOdedra01/DSA/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/KaranOdedra01/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/KaranOdedra01/DSA/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/KaranOdedra01/DSA/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/KaranOdedra01/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0119-pascals-triangle-ii](https://github.com/KaranOdedra01/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0283-move-zeroes](https://github.com/KaranOdedra01/DSA/tree/master/0283-move-zeroes) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/KaranOdedra01/DSA/tree/master/0078-subsets) |
 | [0191-number-of-1-bits](https://github.com/KaranOdedra01/DSA/tree/master/0191-number-of-1-bits) |
 | [0397-integer-replacement](https://github.com/KaranOdedra01/DSA/tree/master/0397-integer-replacement) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/KaranOdedra01/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -272,4 +274,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0397-integer-replacement](https://github.com/KaranOdedra01/DSA/tree/master/0397-integer-replacement) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/KaranOdedra01/DSA/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
