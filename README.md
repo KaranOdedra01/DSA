@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/KaranOdedra01/DSA/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/KaranOdedra01/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0119-pascals-triangle-ii](https://github.com/KaranOdedra01/DSA/tree/master/0119-pascals-triangle-ii) |
+| [0216-combination-sum-iii](https://github.com/KaranOdedra01/DSA/tree/master/0216-combination-sum-iii) |
 | [0283-move-zeroes](https://github.com/KaranOdedra01/DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/KaranOdedra01/DSA/tree/master/0485-max-consecutive-ones) |
 | [0628-maximum-product-of-three-numbers](https://github.com/KaranOdedra01/DSA/tree/master/0628-maximum-product-of-three-numbers) |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/KaranOdedra01/DSA/tree/master/0078-subsets) |
+| [0216-combination-sum-iii](https://github.com/KaranOdedra01/DSA/tree/master/0216-combination-sum-iii) |
 ## Geometry
 |  |
 | ------- |
