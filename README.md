@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/KaranOdedra01/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/KaranOdedra01/DSA/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/KaranOdedra01/DSA/tree/master/0013-roman-to-integer) |
+| [0022-generate-parentheses](https://github.com/KaranOdedra01/DSA/tree/master/0022-generate-parentheses) |
 | [0038-count-and-say](https://github.com/KaranOdedra01/DSA/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/KaranOdedra01/DSA/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/KaranOdedra01/DSA/tree/master/0125-valid-palindrome) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/KaranOdedra01/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/KaranOdedra01/DSA/tree/master/0022-generate-parentheses) |
 | [0119-pascals-triangle-ii](https://github.com/KaranOdedra01/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0392-is-subsequence](https://github.com/KaranOdedra01/DSA/tree/master/0392-is-subsequence) |
 | [0397-integer-replacement](https://github.com/KaranOdedra01/DSA/tree/master/0397-integer-replacement) |
@@ -282,10 +284,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/KaranOdedra01/DSA/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/KaranOdedra01/DSA/tree/master/0078-subsets) |
 | [0216-combination-sum-iii](https://github.com/KaranOdedra01/DSA/tree/master/0216-combination-sum-iii) |
 ## Geometry
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/KaranOdedra01/DSA/tree/master/0836-rectangle-overlap) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/KaranOdedra01/DSA/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
