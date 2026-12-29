@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/KaranOdedra01/DSA/tree/master/1748-sum-of-unique-elements) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/KaranOdedra01/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/KaranOdedra01/DSA/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
+| [1980-find-unique-binary-string](https://github.com/KaranOdedra01/DSA/tree/master/1980-find-unique-binary-string) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/KaranOdedra01/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/KaranOdedra01/DSA/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/KaranOdedra01/DSA/tree/master/2428-maximum-sum-of-an-hourglass) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/KaranOdedra01/DSA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/KaranOdedra01/DSA/tree/master/0242-valid-anagram) |
 | [1748-sum-of-unique-elements](https://github.com/KaranOdedra01/DSA/tree/master/1748-sum-of-unique-elements) |
+| [1980-find-unique-binary-string](https://github.com/KaranOdedra01/DSA/tree/master/1980-find-unique-binary-string) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/KaranOdedra01/DSA/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/KaranOdedra01/DSA/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/KaranOdedra01/DSA/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/KaranOdedra01/DSA/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1903-largest-odd-number-in-string](https://github.com/KaranOdedra01/DSA/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/KaranOdedra01/DSA/tree/master/1927-sum-game) |
+| [1980-find-unique-binary-string](https://github.com/KaranOdedra01/DSA/tree/master/1980-find-unique-binary-string) |
 | [2129-capitalize-the-title](https://github.com/KaranOdedra01/DSA/tree/master/2129-capitalize-the-title) |
 | [2864-maximum-odd-binary-number](https://github.com/KaranOdedra01/DSA/tree/master/2864-maximum-odd-binary-number) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/KaranOdedra01/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -287,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/KaranOdedra01/DSA/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/KaranOdedra01/DSA/tree/master/0078-subsets) |
 | [0216-combination-sum-iii](https://github.com/KaranOdedra01/DSA/tree/master/0216-combination-sum-iii) |
+| [1980-find-unique-binary-string](https://github.com/KaranOdedra01/DSA/tree/master/1980-find-unique-binary-string) |
 ## Geometry
 |  |
 | ------- |
